@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poiret+One&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Actor&family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Rock+Salt&display=swap" rel="stylesheet">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Happy+Monkey&family=Nova+Oval&display=swap" rel="stylesheet">
+
+    
+
+    
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header style="padding:20px 50px">
+            <div>
+                <ul style="list-style-type: none;display: flex;font-size: 18px;">
+                    <li style="padding-right: 12px;"><a href="#homeSection">Home</a></li>
+                    <li style="padding-right: 12px;"><a href="#bookSection">Book</a></li>
+                    <li style="padding-right: 12px;"><a href="#orderSection">Order</a></li>
+                </ul>
+            </div>
+            <div class="logo" style="justify-self: center;display: flex;"> 
+                <p style="font-size:32px ;font-weight: bold;">Cupful</p>
+                <img src="images/PikPng.com_caffeine-png_4482178.png" style="width: 30px;padding-left: 3px;" alt="">
+            </div>
+        
+            <div style="display: flex;font-size: 20px;"> 
+                <i id="cartButton" style="padding: 0 8px; cursor: pointer;" class="bi bi-cart"></i>
+                <i style="padding: 0 8px;" class="bi bi-person-circle"></i>
+            </div>
+
+    </header>
+
+    <!-- <p style="position: relative;">The <br> Passionate <br> Cup of Coffee</p> -->
+
+    <section id="homeSection"></section>
+
+   
+
+    <!---->
+    <div style="display: flex; padding: 30px 50px;justify-content: space-between;">
+        
+        <div  style="display: flex;flex-direction: column ; width: 49%;justify-content: space-between;">
+             <video autoplay muted loop playsinline>
+                <source src="images/3ceb67749899157907650a831ce16a25.mp4" type="video/mp4">
+              </video>
+        </div>
+
+        <div style="display: flex;flex-direction: column;width: 49%;justify-content: space-between;">
+            <img src="images/shot-young-barista-making-coffee-customers-created-with-generative-ai_762026-48006.jpg.avif" alt="">
+
+            <img src="images/barista-making-coffee-coffee-shop_14117-529213.jpg" alt="">
+
+            <div style="display: flex;justify-content: space-between;">
+                <img style="width: 49%;" src="images/Specialty micro-roastery in Denmark | The Brew Company.jpg" alt="">
+                <img style="width: 49%;" src="images/Cappuccino and Latte.jpg">
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- Menu -->
+
+    <h1 id="orderSection" style="text-align: center; margin: 60px 0 40px;">Explore our Best Menu</h1>
+
+    <div class="coffee-shop">
+        <div class="carousel">
+            <div class="coffee-container" id="coffeeContainer">
+            </div>
+            <div class="navigation">
+                <button class="nav-button" id="prevButton">&#8592;</button>
+                <button class="nav-button" id="nextButton">&#8594;</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- about us -->
+    <div class="aboutus">
+        <img st src="images/image-from-rawpixel-id-15560168-png.png" alt="About">
+     <div>
+        <p>About us</p>
+        <p>
+            At Cupful, we believe that a perfect cup of coffee starts with passion and dedication. Located in the heart of the city, our cozy café is where coffee lovers gather to indulge in premium, hand-selected beans sourced from sustainable farms around the world. Whether you're craving a classic espresso, a creamy latte, or one of our signature brews, every cup is crafted with care by our expert baristas. At Cupful, it's more than just coffee—it's a community. Our inviting atmosphere, paired with locally sourced treats, makes it the perfect spot to relax, connect, and savor the moment. Welcome to Cupful, where every sip tells a story.
+        <a href="">Learn more<i class="bi bi-arrow-right-short"></i></a>
+
+        </p>
+        
+     </div>
+    
+    </div>
+
+      <!-- Timing-->
+
+      <h1 class="opening-title">OPENING TIMES</h1>
+
+      <div class="timing-container">
+        <div class="timing-image">
+            <img src="images/Generate Images for Free.jpg" alt="">
+
+        </div>
+        <div class="timing-content">
+            <div class="opening-times">
+                <ul class="timing-list">
+                    <li>
+                        <span class="day">WEEK DAYS</span> <span class="dots">.....................</span> <span class="time">7.00 – 18:00</span>
+                    </li>
+                    <li>
+                        <span class="day">SATURDAY</span> <span class="dots">.....................</span> <span class="time">9.00 – 17:00</span>
+                    </li>
+                    <li>
+                        <span class="day">SUNDAY</span> <span class="dots">.....................</span> <span class="time">CLOSED</span>
+                    </li>
+                </ul>
+                <div id="bookSection" class="booking-container"></div>
+                    <p class="booking-info">Book your table for lunch or dinner.</p>
+                <div class="booking-contact">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+1 1256 2567912</span>
+                </div>
+                <a href="#" class="booking-button">BOOKING NOW</a>
+            </div>
+        </div>
+      </div>
+
+
+
+ 
+
+
+    <!-- Comment -->
+
+    <div class="contact-container">
+        <div class="contact-form">
+            <h2 class="contact-heading">GET IN TOUCH</h2>
+            <h1 class="contact-subheading">FEEL FREE TO CONTACT US FOR MORE INFO AND UPDATES</h1>
+            <form class="form">
+                <input type="email" class="input email" placeholder="Your Email Address" required>
+                <div class="input-group">
+                    <input type="text" class="input  name" placeholder="Your Name" required>
+                    <input type="text" class="input  phone" placeholder="Your Phone No." required>
+                </div>
+                <textarea class="input message" placeholder="Message..." required></textarea>
+                <button type="submit" class="submit-btn">GET STARTED</button>
+            </form>
+        </div>
+        <div class="contact-image">
+            <img src="./images/Quiet Mornings.jpg" alt="Contact Image">
+        </div>
+    </div>
+
+  
+
+        <!-- Booking page-->
+
+       
+            <div class="booking-container">
+                       <!-- Right side Reservation Form -->
+              <div class="reservation-form">
+                <h1 class="reservation-title">Booking a table</h1>
+                
+                <!-- Number of Persons Dropdown -->
+                <label class="reservation-label" for="persons">Number of Persons</label>
+                <select class="reservation-select" id="persons">
+                  <option value="2">2 People</option>
+                  <option value="4" selected>4 People</option>
+                  <option value="6">6 People</option>
+                  <option value="8">8 People</option>
+                </select>
+        
+                <!-- Date Picker -->
+                <label class="reservation-label" for="date">Date</label>
+                <input class="reservation-input" type="date" id="date">
+        
+                <!-- Time Picker -->
+                <label class="reservation-label" for="time">Time</label>
+                <input class="reservation-input" type="time" id="time">
+        
+                <!-- Submit Button -->
+                <button class="reservation-button" type="button">BOOK A TABLE</button>
+              </div>
+              <!-- right side Google Map Embed -->
+              <div class="map-section">
+                <iframe class="map-embed" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3612.9897403392274!2d55.1596459749523!3d25.102208635542386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f638e7ac4f2d3%3A0xec919842ff503d0b!2sHeriot-Watt%20University!5e0!3m2!1sen!2sae!4v1729952196516!5m2!1sen!2sae" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+        
+              
+            </div>
+
+
+             <!-- Contact Section -->
+
+             <h1 class="contact-section-heading " style="margin-bottom: 120px ;">Let's Connect</h1>
+
+             <div class="contact-section">
+            <div class="contact-box">
+                <div class="icon-container">
+                    <i class="bi bi-headset"></i>
+                </div>
+                <div class="contact-info">
+                    <h4> Call US</h4>
+                    <p>+971 4 571 7000</p>
+
+                 </div>
+            </div>
+
+        <div class="contact-box">
+            <div class="icon-container">
+                <i class="bi bi-envelope"></i>
+            </div>
+
+            <div class="contact-info">
+                <h4>Drop Mail</h4>
+                <p>n.jbzrgi@gmail.com</p>
+             </div>
+           
+        </div>
+
+        <div class="contact-box">
+            <div class="icon-container">
+                <i class="bi bi-pin-map-fill"></i>
+            </div>
+
+            <div class="contact-info">
+                <h4>Location</h4>
+                <p>Knowledge Park</p>
+             </div>
+            
+        </div>
+    </div>
+
+
+
+        <!-- Subscribe -->
+
+        <div class="subscribe">
+            <div style="padding-bottom: 20px;">
+                <p id="pa22">Subscribe to our <span style="color: #5F2E05;"> Newsletter</span><br>
+                    & Get Compony News
+                </p>
+            </div>
+            <div>
+              <input id="mail" type="email" name="mailaddress" required placeholder="Email">
+              <button>SUBSCRIBE</button>
+            </div>
+        </div>
+    
+    
+
+    
+
+
+    <!-- down -->
+    <img src="images/Lovepik_com-400298888-still-life-coffee.png" style="width: 100%;" alt="">
+
+    <div id="orderPopup">
+        <h2 id="popupTitle">Order Details</h2>
+        <div id="popupDetails"></div>
+        <button id="closePopupButton">X</button>
+        <button id="clearOrderButton">Clear Order</button>
+    </div>
+
+    <div id="cartPopup">
+        <div id="popupContent" class="popup-content">
+            <!-- Left: Order Details -->
+            <div id="orderDetails" class="order-details">
+                <h2>Your Order</h2>
+                <ul id="orderList"></ul>
+            </div>
+            <!-- Right: Order Summary -->
+            <div id="orderSummary" class="order-summary">
+                <h2>Summary</h2>
+
+                <div class="summary-details">
+                    <p id="totalItems">Total Items: 0</p>
+                </div>
+
+                <div class="total-price-container">
+                    <p class="total-price"> <span id="totalPrice">$0</span></p>
+                    <hr>
+                    <button id="checkoutButton" class="checkout-button">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal Popup -->
+    <div id="checkoutModal" class="checkout-modal">
+        <div class="modal-content">
+            <h2>Sign Up or Log In</h2>
+            <p>To complete your purchase, please sign up or log in.</p>
+            <div class="modal-buttons">
+                <button id="signUpButton">Sign Up</button>
+                <button id="logInButton">Log In</button>
+            </div>
+                <button id="closeModalButton" class="close-modal-button">X</button>
+        </div>
+    </div>
+    
+
+ <script src="js/coffee.js"></script>
+</body>
+</html>

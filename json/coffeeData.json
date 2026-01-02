@@ -1,0 +1,14 @@
+[
+    { "name": "Cappuccino", "img": "./images/Cappuccino.jpg", "price": 1.0 },
+    { "name": "Americano", "img": "./images/7.jpg", "price": 1.0 },
+    { "name": "Espresso", "img": "./images/31ce40d170a51f4347467261991651d7.jpg.webp", "price": 1.0 },
+    { "name": "Latte", "img": "./images/Xícara de capuccino de café quente com latte art na mesa de madeira no café | Foto Premium.jpg", "price": 1.0 },
+    { "name": "Mocha", "img": "./images/5.jpg", "price": 1.0 },
+    { "name": "Macchiato", "img": "./images/Copycat Starbucks Caramel Macchiato Recipe.jpg", "price": 1.0 },
+    { "name": "Ristretto", "img": "./images/Delicious Barista Made Latte Art.jpg", "price": 1.0 },
+    { "name": "Affogato", "img": "./images/Unsere Rezepte | EDEKA.jpg", "price": 1.0 },
+    { "name": "Flat White", "img": "./images/Color perfection!.jpg", "price": 1.0 },
+    { "name": "Iced Coffee", "img": "./images/ -2 copy.jpg", "price": 1.0 },
+    { "name": "Irish Coffee", "img": "./images/Irish Cream Iced Coffee.jpg", "price": 1.0 },
+    { "name": "Turkish Coffee", "img": "./images/KAHVE MASTIC Turkish Coffee.jpg", "price": 1.0 }
+]

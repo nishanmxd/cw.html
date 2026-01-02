@@ -1,0 +1,119 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.loginPoster{
+    width: 40%;
+}
+  /* Login */
+.login-container {
+    width: 450px;
+    padding: 0 20px;
+    margin: 0 auto;
+    background: #fff;
+}
+
+h2 {
+    text-align: center;
+    color: #000;
+    font-size: 24px;
+    line-height: 30px;
+    border-bottom: black solid 2px;
+    display: inline-block;
+    margin: 0px auto 10px ;
+    text-align: center;
+}
+
+.login-container p {
+    color: #555;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin: 10px 0;
+    position: relative;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input[type=email], input[type=password] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 25px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    font-size: 14px;
+}
+
+
+.forgot-password {
+    color: #c8670d;
+    font-size: 12px;
+    position: absolute;
+    right: 0;
+    top: 75px;
+    text-decoration: none;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    height: 50px;
+    background-color: rgb(128, 63, 30);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    margin-top: 60px;
+}
+
+.login-btn:hover {
+    background-color: #c8670d;
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+ .back-btn {
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.back-btn i {
+    color: rgba(0, 0, 0, 0.695);
+  
+}
+
+.create-account{
+    color: black;
+    font-weight: bold;
+
+}
+
+.create-account:hover, .back-btn:hover {
+    text-decoration: underline;
+}
+
+
+@media all and (max-width: 767px){
+
+.loginPoster{
+    width: 70%;
+}
+  }
